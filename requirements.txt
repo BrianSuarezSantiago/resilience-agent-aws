@@ -1,0 +1,10 @@
+strands-agents-tools
+strands-agents
+mcp
+fastapi
+pydantic
+requests
+colorama
+uvicorn
+rich
+boto3
